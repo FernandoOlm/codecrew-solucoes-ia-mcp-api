@@ -1,0 +1,7 @@
+# Nunca comite chaves de API nem arquivos de ambiente
+.env
+.env.*
+!.env.example
+*.key
+node_modules/
+__pycache__/

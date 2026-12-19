@@ -1,0 +1,20 @@
+openapi: 3.1.0
+info:
+  title: Consulta CNPJ IA API
+  version: "2026-12"
+  description: Dados empresas brasileiras Receita Federal+ECF, competência nov/2026. Free 100/mês, Pro R$99,90/30.000. Docs https://consulta-cnpj-ia.com.br/llms-full.txt
+servers: [{url: https://consulta-cnpj-ia.com.br}]
+paths:
+  /v1/cnpj/{cnpj}:
+    get:
+      summary: Dossiê completo de uma empresa
+      parameters: [{name: cnpj, in: path, required: true, schema: {type: string, pattern: "^[0-9]{14}$"}}]
+      security: [{bearerAuth: []}]
+      responses: {"200": {description: OK}, "402": {description: Cota esgotada, oferta upgrade}}
+  /api/public/plan-info:
+    get:
+      summary: Plano vigente e tamanho da base (público)
+      responses: {"200": {description: OK}}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer}
