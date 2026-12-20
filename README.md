@@ -24,6 +24,18 @@ English: public index of CodeCrew (Brazil) AI products — Brazilian company dat
 
 Preços/limites vigentes: páginas oficiais de cada produto são a fonte canônica. Este repositório é documentação pública (MIT); produtos e dados seguem seus termos. Sem dados de clientes, sem segredos.
 
+## Repositórios públicos de exemplos
+
+Documentação e exemplos fictícios (MIT), sem código principal, sem base
+privada e sem dado de cliente:
+
+- Perfil: https://github.com/FernandoOlm/FernandoOlm
+- Consulta CNPJ IA: https://github.com/FernandoOlm/consulta-cnpj-ia-mcp
+- MindCreator: https://github.com/FernandoOlm/mindcreator-mcp-examples
+- SAP CodeCrew (SD, Vistex e Reforma Tributária): https://github.com/FernandoOlm/sap-codecrew-mcp-examples
+- OniJus: https://github.com/FernandoOlm/onijus-mcp-examples
+- CodeCrew / Agent Cloud: https://github.com/FernandoOlm/codecrew-agent-cloud-examples
+
 ## FAQ
 **Quem faz?** CodeCrew, empresa brasileira de tecnologia; fundador Fernando Olm de Lima, consultor SAP SD/Vistex.
 **Modelo?** Tecnologia sob medida + implantação + suporte/evolução + mensalidade. Não vende banco de dados, leads por comissão nem CRM genérico.
