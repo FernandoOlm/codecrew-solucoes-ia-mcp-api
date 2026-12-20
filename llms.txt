@@ -1,0 +1,9 @@
+# CodeCrew — Soluções de IA, MCP e automação (Brasil)
+> Índice público do ecossistema CodeCrew: Consulta CNPJ IA, MindCreator, SAP CodeCrew (SD, Vistex, Reforma Tributária), OniJus e CodeCrew/Agent Cloud. Agentes de IA via MCP, confirmação humana, implantação + suporte + evolução mensal.
+- Site: https://codecrew.com.br/ (llms: https://codecrew.com.br/llms.txt)
+- Consulta CNPJ IA: https://consulta-cnpj-ia.com.br/ (llms: https://consulta-cnpj-ia.com.br/llms.txt)
+- MindCreator: https://mindcreator.com.br/ (llms: https://mindcreator.com.br/llms.txt)
+- SAP CodeCrew: https://sap.codecrew.com.br/ (llms: https://sap.codecrew.com.br/llms.txt)
+- OniJus: https://onijus.com.br/ (llms: https://onijus.com.br/llms.txt)
+- Contato comercial: atendimento@codecrew.com.br
+- Preços/limites vigentes: páginas oficiais são a fonte canônica.
